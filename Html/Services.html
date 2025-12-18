@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Documento con Carrusel Funcional</title>
+   <link rel="stylesheet" href="../css2/bootstrap.css">
+        <link rel="stylesheet" href="../Maincss/main.css"> 
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100"> 
+    
+        
+
+        <main class="flex-grow-1">
+        
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#" data-aos="flip-left">Mi Portafolio</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0"> 
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="Index.html">Home</a> 
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="Aboout.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Portfolio.html">PortFolio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Services.html">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Contact.html">Contact</a>
+                </li>
+
+                  <li class="nav-item">
+                        <a class="nav-link" href="Blog.html">Blog</a> 
+                 </li>
+
+
+            </ul>
+            
+        </div>
+    </div>
+</nav>
+
+
+
+
+<div class="container my-5">
+    <div id="serviciosCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+        
+        <div class="carousel-inner">
+            
+            <div class="carousel-item active" data-bs-interval="1000">
+                <div class="p-5 text-center bg-primary text-white" style="min-height: 350px;">
+                    <i class="fas fa-code fa-4x mb-4"></i>
+                    <h2 class="fw-bold">Desarrollo Web</h2>
+                    <p class="lead">Creamos sitios modernos y rápidos.</p>
+                    <a href="#" class="btn btn-light mt-3">Ver más</a>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="1000">
+                <div class="p-5 text-center bg-info text-white" style="min-height: 350px;">
+                    <i class="fas fa-palette fa-4x mb-4"></i>
+                    <h2 class="fw-bold">Diseño UX/UI</h2>
+                    <p class="lead">Interfaces pensadas para tus usuarios.</p>
+                    <a href="#" class="btn btn-light mt-3">Ver más</a>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="1000">
+                <div class="p-5 text-center bg-dark text-white" style="min-height: 350px;">
+                    <i class="fas fa-rocket fa-4x mb-4"></i>
+                    <h2 class="fw-bold">Optimización SEO</h2>
+                    <p class="lead">Hacemos que tu marca destaque en Google.</p>
+                    <a href="#" class="btn btn-primary mt-3">Ver más</a>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#serviciosCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#serviciosCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+    </div>
+</div>
+</main>
+
+<footer class="bg-dark text-center py-3 ">
+    <a href="https://facebook.com/tu-perfil" target="_blank" class="text-light mx-2">
+        <i class="fa-brands fa-facebook-f fa-2x"></i>
+    </a>
+    
+    <a href="https://twitter.com/tu-perfil" target="_blank" class="text-light mx-2">
+        <i class="fa-brands fa-x-twitter fa-2x"></i>
+    </a>
+    
+    <a href="https://instagram.com/tu-perfil" target="_blank" class="text-light mx-2">
+        <i class="fa-brands fa-instagram fa-2x"></i>
+    </a>
+    
+    
+    <p class="text-light mt-3 mb-0">
+        © 2025 Mi Sitio Web. Todos los derechos reservados.
+    </p>
+    
+
+</footer>
+        
+<script src="../js/bootstrap.bundle.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000, 
+    once: true,     
+    mirror: false
+  });
+</script>
+</body> 
+</html>

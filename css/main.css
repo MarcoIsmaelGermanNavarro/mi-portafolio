@@ -1,0 +1,31 @@
+#nombre {
+  color: red;
+}
+
+.hero-section {
+  background-color: #e9ecef;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  border-bottom: 2px solid #ff5733;
+}
+
+.card-img-fixed-heigth {
+  height: 300px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.navbar {
+  border-bottom: 1px solid #6c757d;
+}
+
+.img-portfolio {
+  transition: transform 0.3s ease;
+  border-radius: 8px;
+}
+.img-portfolio:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=main.css.map */
